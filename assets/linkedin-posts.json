@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-11-25T19:20:41.041Z",
+  "generatedAt": "2026-12-01T05:49:51.571Z",
   "source": "buffer",
   "posts": [
+    {
+      "id": "6b0e104a2448631a137f68f8",
+      "date": "Nov 2026",
+      "publishedAt": "2026-11-30T02:08:52.983Z",
+      "feat": true,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7532988996243623936",
+      "tags": [],
+      "en": {
+        "t": "Harta del trend: “me cansé de la IA entonces lo hice a mano” y terminan subiendo algo…",
+        "d": "En fin, feliz domingo!"
+      },
+      "es": {
+        "t": "Harta del trend: “me cansé de la IA entonces lo hice a mano” y terminan subiendo algo…",
+        "d": "En fin, feliz domingo!"
+      }
+    },
     {
       "id": "6af50022304f8985c471f249",
       "date": "Nov 2026",
@@ -46,7 +62,7 @@
       "id": "6af500228a1a2f52b50e51f9",
       "date": "Nov 2026",
       "publishedAt": "2026-11-23T14:04:52.971Z",
-      "feat": true,
+      "feat": false,
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7530632466760581120",
       "tags": [
         "AI",
@@ -100,26 +116,6 @@
       "es": {
         "t": "A confident AI answer makes me want to check the source.",
         "d": "If it says sales grew 12%, I want to see the dates, the calculation, and the data behind it. Were returns included? Are we comparing the same stores? Those details change what the number means and what someone might do with it. For AI-assisted analysis, being able to trace an answer matters to me as much as how clearly it's written. #AI #DataAnalytics…"
-      }
-    },
-    {
-      "id": "6af50021bc9f3773a1aa92d6",
-      "date": "Nov 2026",
-      "publishedAt": "2026-11-18T14:04:16.887Z",
-      "feat": false,
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7528820376613769216",
-      "tags": [
-        "AI",
-        "GenerativeAI",
-        "Collaboration"
-      ],
-      "en": {
-        "t": "Imagine a meeting summary that says, \"The team agreed to launch.\"",
-        "d": "In the meeting, one person supported it, two raised concerns, and nobody made a final decision. That's why I'd ask an AI summary to separate decisions, open questions, and disagreements. A smooth paragraph can hide exactly what the next meeting needs to resolve. When you review a summary, check what happened to the uncertainty. What do you usually find…"
-      },
-      "es": {
-        "t": "Imagine a meeting summary that says, \"The team agreed to launch.\"",
-        "d": "In the meeting, one person supported it, two raised concerns, and nobody made a final decision. That's why I'd ask an AI summary to separate decisions, open questions, and disagreements. A smooth paragraph can hide exactly what the next meeting needs to resolve. When you review a summary, check what happened to the uncertainty. What do you usually find…"
       }
     }
   ]
