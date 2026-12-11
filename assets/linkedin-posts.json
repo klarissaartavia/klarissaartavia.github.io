@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-03T02:28:25.571Z",
+  "generatedAt": "2026-12-11T05:55:21.703Z",
   "source": "buffer",
   "posts": [
+    {
+      "id": "6b1b3133fb84a69829efec65",
+      "date": "Dec 2026",
+      "publishedAt": "2026-12-11T01:00:27.365Z",
+      "feat": true,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536958040130965504",
+      "tags": [
+        "DataQuality",
+        "AgenticAI",
+        "DataEngineering"
+      ],
+      "en": {
+        "t": "How many times should a team check the same file before the check becomes a test?",
+        "d": "I built a set of AI agents to help turn implementation requirements into data validation rules. AI proposes the checks. Code runs them consistently. People review the exceptions that actually require a decision. For example, code can flag two nearly identical demand records. It can’t tell whether they’re two real orders or a duplicate if the source has no…"
+      },
+      "es": {
+        "t": "How many times should a team check the same file before the check becomes a test?",
+        "d": "I built a set of AI agents to help turn implementation requirements into data validation rules. AI proposes the checks. Code runs them consistently. People review the exceptions that actually require a decision. For example, code can flag two nearly identical demand records. It can’t tell whether they’re two real orders or a duplicate if the source has no…"
+      }
+    },
     {
       "id": "6b0e104a2448631a137f68f8",
       "date": "Nov 2026",
@@ -42,7 +62,7 @@
       "id": "6af50022cb4c7286fdffb8ff",
       "date": "Nov 2026",
       "publishedAt": "2026-11-24T14:05:22.906Z",
-      "feat": true,
+      "feat": false,
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7530994979918479363",
       "tags": [
         "AI",
@@ -96,26 +116,6 @@
       "es": {
         "t": "Explaining the same project to AI in every new conversation sounds exhausting.",
         "d": "I'd rather keep a short project note: the goal, the audience, the terms we use, and the decisions already made. Then update it when something changes. It also gives me something concrete to review when an answer goes off track. Did the AI miss the context, or did I give it an outdated version? What belongs in your project note? #AI #KnowledgeManagement…"
-      }
-    },
-    {
-      "id": "6af50021cb4c7286fdffb8c4",
-      "date": "Nov 2026",
-      "publishedAt": "2026-11-19T14:04:19.435Z",
-      "feat": false,
-      "url": "https://www.linkedin.com/feed/update/urn:li:share:7529182774855966723",
-      "tags": [
-        "AI",
-        "DataAnalytics",
-        "DataQuality"
-      ],
-      "en": {
-        "t": "A confident AI answer makes me want to check the source.",
-        "d": "If it says sales grew 12%, I want to see the dates, the calculation, and the data behind it. Were returns included? Are we comparing the same stores? Those details change what the number means and what someone might do with it. For AI-assisted analysis, being able to trace an answer matters to me as much as how clearly it's written. #AI #DataAnalytics…"
-      },
-      "es": {
-        "t": "A confident AI answer makes me want to check the source.",
-        "d": "If it says sales grew 12%, I want to see the dates, the calculation, and the data behind it. Were returns included? Are we comparing the same stores? Those details change what the number means and what someone might do with it. For AI-assisted analysis, being able to trace an answer matters to me as much as how clearly it's written. #AI #DataAnalytics…"
       }
     }
   ]
